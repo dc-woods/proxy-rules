@@ -26,3 +26,9 @@ DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,qlogo.cn
+
+# 交发智慧出行小程序 API（国内服务必须直连）
+DOMAIN-SUFFIX,jfzhcx.com
+
+# App Store 下载与商店接口（直连走国内 DNS 命中国内 CDN）
+DOMAIN-SUFFIX,itunes.apple.com
