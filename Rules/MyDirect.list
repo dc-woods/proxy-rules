@@ -33,3 +33,6 @@ DOMAIN-SUFFIX,youbikecn.com
 
 # App Store 下载与商店接口（直连走国内 DNS 命中国内 CDN）
 DOMAIN-SUFFIX,itunes.apple.com
+
+# Jump Desktop 官方信令 / 接口 / 登录 / 更新 / 中继域名（docs.jumpdesktop.com）
+DOMAIN-SUFFIX,jumpdesktop.com
