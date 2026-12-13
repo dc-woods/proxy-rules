@@ -36,3 +36,9 @@ DOMAIN-SUFFIX,itunes.apple.com
 
 # Jump Desktop 官方信令 / 接口 / 登录 / 更新 / 中继域名（docs.jumpdesktop.com）
 DOMAIN-SUFFIX,jumpdesktop.com
+
+# 麦德龙停车券（微信扫码领券 H5，国内服务必须直连；跟进 32）
+DOMAIN-SUFFIX,maidelong.com
+
+# 中油好客 / 昆仑好客 App 后端（国内服务必须直连；跟进 27）
+DOMAIN-SUFFIX,kunlunjyk.com
