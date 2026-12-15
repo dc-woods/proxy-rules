@@ -42,3 +42,6 @@ DOMAIN-SUFFIX,maidelong.com
 
 # 中油好客 / 昆仑好客 App 后端（国内服务必须直连；跟进 27）
 DOMAIN-SUFFIX,kunlunjyk.com
+
+# 土耳其银行间卡中心 BKM 3DS 验证（Oyunfor / PayTR 付款链全程同出口直连；2026-12-15）
+DOMAIN-SUFFIX,bkm.com.tr
