@@ -45,3 +45,6 @@ DOMAIN-SUFFIX,kunlunjyk.com
 
 # 土耳其银行间卡中心 BKM 3DS 验证（Oyunfor / PayTR 付款链全程同出口直连；2026-12-15）
 DOMAIN-SUFFIX,bkm.com.tr
+
+# 蜜雪冰城 App 后端（国内服务必须直连；跟进 49）
+DOMAIN-SUFFIX,mxbc.net
